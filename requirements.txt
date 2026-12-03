@@ -1,0 +1,3 @@
+# Program ini hanya memakai modul bawaan Python (math),
+# jadi tidak ada library tambahan yang perlu di-install.
+# Versi Python yang disarankan: 3.8 atau lebih baru.
